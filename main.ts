@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-const LINE = "I didn't understand a word of that, so I rephrased your question and hoped you wouldn't notice.";
+const LINE = "I didn't understand a word of that, so I rephrased your question and nodded like I had it all figured out.";
 
 function fail(msg: string): never {
   throw new Error(msg);
